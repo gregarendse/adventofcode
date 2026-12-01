@@ -1,0 +1,14 @@
+package {{.Package}}
+
+import (
+	"testing"
+
+	"github.com/gregarendse/adventofcode/internal/aoc"
+)
+
+func TestDay(t *testing.T) {
+	aoc.Run(t, Day{}, []aoc.Case{
+		{Input: "sample.txt", PartOne: 0, PartTwo: 0},
+		{Input: "input.txt", PartOne: 0, PartTwo: 0},
+	})
+}

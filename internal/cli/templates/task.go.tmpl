@@ -1,0 +1,26 @@
+// Advent of Code {{.Year}} — Day {{.Day}}: https://adventofcode.com/{{.Year}}/day/{{.Day}}
+package {{.Package}}
+
+import "github.com/gregarendse/adventofcode/internal/aoc"
+
+type Day struct{}
+
+var _ aoc.Solver = Day{}
+
+func (Day) PartOne(input string) (int, error) {
+	lines, err := aoc.Lines(input)
+	if err != nil {
+		return 0, err
+	}
+	_ = lines
+	return 0, nil
+}
+
+func (Day) PartTwo(input string) (int, error) {
+	lines, err := aoc.Lines(input)
+	if err != nil {
+		return 0, err
+	}
+	_ = lines
+	return 0, nil
+}
